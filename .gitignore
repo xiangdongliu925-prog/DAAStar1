@@ -1,0 +1,5 @@
+model_weights/
+logs/
+viz_outputs/
+*.ckpt
+*.pth

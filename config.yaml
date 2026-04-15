@@ -1,0 +1,60 @@
+dataset_name: "tmpd"
+method: "daa_mix"
+
+seed: 0
+eval_seed: 0
+
+dataset_dir: "./datasets"
+dataset_file_name: "all_064_moore_c16"   # ✅ 已修复
+
+log_root: "./model_weights"
+resume_root: "./model_weights"
+
+enable_resume: False
+
+Tmax: 0.25
+g_ratio: 0.5
+tb_factor: 0.001
+
+logger: ""
+
+transpath:
+  mode: null
+  enable_diag_astar: True
+  enable_gt_ppm: False
+  pretrained_model_path: "./model_weights/transpath/weights/focal.pth"
+  save_dir: "./results/transpath"
+
+motion_planning_lib:
+  save_solution: False
+  save_dir: "./results/motion_planning_solutions"
+
+sdd:
+  hardness_threshold: 1.0
+
+encoder:
+  input: null
+  arch: null
+  depth: null
+  const: null
+
+rotation:
+  const: 0.5
+
+heuristic:
+  const: 1.0
+  enable_norm_heuristic: False
+
+params:
+  batch_size: 32
+  num_epochs: null
+  lr: null
+
+hydra:
+  job:
+    chdir: False
+
+vastar_gt_config:
+  g_ratio: 0.5
+  rotation:
+    const: 0.0

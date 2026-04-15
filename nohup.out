@@ -1,0 +1,5 @@
+bash: line 1: 18790 Killed                  CUDA_VISIBLE_DEVICES=0 python -u train.py > logs/tmpd_daa_mix.log 2>&1
+bash: line 1: 38908 Killed                  CUDA_VISIBLE_DEVICES=0 python -u train.py > logs/tmpd_daa_mix.log 2>&1
+bash: line 1: 42338 Killed                  CUDA_VISIBLE_DEVICES=0 python -u train.py > logs/tmpd_daa_mix.log 2>&1
+bash: line 1: 47494 Killed                  CUDA_VISIBLE_DEVICES=0 python -u train.py > logs/tmpd_daa_mix.log 2>&1
+bash: line 1: 57074 Killed                  CUDA_VISIBLE_DEVICES=0 python -u train.py > logs/tmpd_daa_mix.log 2>&1
